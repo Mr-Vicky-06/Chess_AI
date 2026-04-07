@@ -1,0 +1,8 @@
+# Chess AI Backend Dependencies
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-chess==1.999
+torch>=2.0.0
+numpy>=1.24.0
+pydantic>=2.0.0
+kagglehub>=0.2.0
